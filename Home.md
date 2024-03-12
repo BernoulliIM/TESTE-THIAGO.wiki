@@ -88,4 +88,4 @@ Dados sobre as unidades Bernoulli disponibilizados para entender a localização
 ### 22. visitas (visitas_crm):
 Registros de visitas a escolas parceiras ou em potencial contem dados de data de visita quem realizou que atendeu o funcionário e observações importante sobre a visita
 
-@InteligenciaMercado
+@BernoulliIM
