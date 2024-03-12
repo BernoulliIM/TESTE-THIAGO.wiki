@@ -27,7 +27,7 @@ Esta tabela serve como um catálogo para descrever outras tabelas e campos dentr
 
 > [Link para tabela em excel](https://bernoulli-my.sharepoint.com/:x:/g/personal/thiago_marasco_bernoulli_com_br/EQXBLPhyMLhOgPfjquOgxekBPPGdkkSIQRsP1s3ENlYR2g?e=4Zw1ry)
 
-### 4. CepsSsa_estatico, CepsSPBq_estatico,Cep60kmBh_estatico:
+### 4. CepsSsa_estatico, CepsSPBq_estatico, Cep60kmBh_estatico:
 Feita com intuito de obter os CEPS de escolas em região emergentes para novas escolas em potencial para negociações Bernoulli
 
  Atualizada Manualmente.
@@ -88,3 +88,4 @@ Dados sobre as unidades Bernoulli disponibilizados para entender a localização
 ### 22. visitas (visitas_crm):
 Registros de visitas a escolas parceiras ou em potencial contem dados de data de visita quem realizou que atendeu o funcionário e observações importante sobre a visita
 
+@InteligenciaMercado
