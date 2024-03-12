@@ -4,12 +4,14 @@ Este documento descreve as tabelas contidas no banco de dados e o propósito de 
 A documentação se destina a fornecer uma visão geral da estrutura do banco de dados e como os dados estão organizados.
 
 ## Estrutura:
+
 Cada tabela tem denominado em seu final a origem do dado e se a base contem histórico ou e atualizada.
-"_crm": Origem do Dynamics CRM.
-"_rm": Origem do Totvs RM.
-"_estatico": Base não contem histórico e pode ou não ser atualizada verificar olhando o script python.
-"_operacoes": Dados destinados para o time de operações (Time da Celia).
-"_'nomedetabela'": Bases intermediarias para relação de muitos para muitos.
+
+> * "_crm": Origem do Dynamics CRM.
+> * "_rm": Origem do Totvs RM.
+> * "_estatico": Base não contem histórico e pode ou não ser atualizada verificar olhando o script python.
+> * "_operacoes": Dados destinados para o time de operações (Time da Celia).
+> * "_'nomedetabela'": Bases intermediarias para relação de muitos para muitos.
 
 
 ## Tabelas
