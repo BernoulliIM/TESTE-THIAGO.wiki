@@ -15,77 +15,70 @@ Cada tabela tem denominado em seu final a origem do dado e se a base contem hist
 
 
 ## Tabelas
-### 1. Control de log CRM (auditoria_crm):
- Tabela para controle de Log e atuações dentro do CRM.
+### Auditoria CRM (auditoria_crm):
+Esta tabela é essencial para o monitoramento e controle de atividades dentro do sistema CRM, registrando todas as interações e alterações feitas pelos usuários. Serve como uma ferramenta de auditoria para garantir a integridade dos dados e facilitar a revisão de atuações específicas dentro do CRM, contribuindo para a segurança e conformidade das informações.
 
-### 2. Bases Alunos BH (Base_Alunos_BH_estatico):
- Base para controle calculo de alunos em BH para futuras pesquisas de mercado dentro de região.
- Atualizada Manualmente.
+### Base de Alunos BH (Base_Alunos_BH_estatico):
+Desenvolvida para armazenar dados estratégicos sobre alunos em Belo Horizonte, esta base é utilizada para análises e pesquisas de mercado regionais. Com atualizações manuais, proporciona insights valiosos para a elaboração de estratégias de expansão e oferta educacional adequadas às necessidades da região.
 
-### 3. CatalogoDeDados (catalogodedados):
-Esta tabela serve como um catálogo para descrever outras tabelas e campos dentro do banco de dados. Ela facilita a compreensão da estrutura do banco de dados, fornecendo metadados sobre as tabelas, seus campos e os tipos de dados usados.
+### Catálogo de Dados (catalogodedados):
+Atua como um repositório de metadados, descrevendo outras tabelas, seus campos e tipos de dados no banco de dados. Facilita o entendimento da estrutura e organização do banco, promovendo uma navegação mais eficiente e compreensão ampla das informações disponíveis.
 
-> [Link para tabela em excel](https://bernoulli-my.sharepoint.com/:x:/g/personal/thiago_marasco_bernoulli_com_br/EQXBLPhyMLhOgPfjquOgxekBPPGdkkSIQRsP1s3ENlYR2g?e=4Zw1ry)
+### CEPs de Escolas em Regiões Emergentes (CepsSsa_estatico, CepsSPBq_estatico, Cep60kmBh_estatico):
+Coleção de tabelas com o objetivo de mapear os CEPs de escolas em áreas com potencial de crescimento, visando identificar locais estratégicos para novas parcerias ou expansão da rede Bernoulli. Estas bases são atualizadas manualmente e são cruciais para o planejamento estratégico e análises de mercado.
 
-### 4. CepsSsa_estatico, CepsSPBq_estatico, Cep60kmBh_estatico:
-Feita com intuito de obter os CEPS de escolas em região emergentes para novas escolas em potencial para negociações Bernoulli
+### Churn Escolar (churn_estatico):
+Compila dados relevantes do CRM e RM para identificar escolas em processo de churn ou em risco de desligamento. Essa tabela é fundamental para estratégias de retenção, permitindo intervenções proativas para manter parcerias valiosas.
 
- Atualizada Manualmente.
+### Coluna de Nome Chave CRM (coluna_nome_chave_crm):
+Campo específico para controle interno e identificação de dados via API do CRM, não sendo relevante para análises gerais e devendo ser desconsiderado em consultas externas.
 
-### 5. Churn (churn_estatico):
-Tabela com dados provenientes do CRM e RM para identificar escolas em churn ou processo de churn.
+### Concorrência (Concorencia_crm):
+Armazena detalhes sobre concorrências identificadas pelo sistema CRM, incluindo informações sobre o tipo de material envolvido, valor, duração do contrato, entre outros. Esta tabela é uma ferramenta vital para entender o ambiente competitivo e aprimorar estratégias de mercado.
 
-Atualizada mas sem historico.
+### Contratos (contrato_crm):
+Registra todos os contratos firmados através do CRM, fornecendo um histórico completo e detalhado das parcerias estabelecidas, termos, valores e prazos. É uma fonte de informação chave para a gestão de relações e acompanhamento de compromissos.
 
-### 6. coluna_nome_chave_crm:
-Coluna para controle interno de identificação de dados via API do CRM desconsiderar a tabela
+### Empresas Educacionais (empresa_crm):
+Detalha escolas e instituições educacionais cadastradas na base de dados, incluindo informações como nome, localização, contato e status de oportunidade. Esta tabela é essencial para o mapeamento de potenciais negócios e fortalecimento da rede de parceiros.
 
-### 7. Concorrência (Concorencia_crm):
-Armazena informações sobre concorrências dentro de um sistema CRM. Cada registro detalha uma concorrência, incluindo o nome, tipo de material envolvido, valor associado, tempo de contrato, e mais. Isso ajuda a gerenciar e analisar concorrências relevantes para a empresa.
+### Escola Privada (EscolaPrivada_estatica):
+Centraliza informações sobre escolas privadas dentro do escopo da Bernoulli, facilitando o acesso a dados cruciais para análises de mercado e estratégias de atuação específicas para este segmento.
 
-### 8. Contratos (contrato_crm):
-Contratos que já foram cadastrados dentro do CRM
+### Funcionários (funcionarios_crm):
+Cadastra todos os funcionários ativos no sistema CRM, incluindo seus dados de contato, função e informações adicionais pertinentes. Esta base é importante para a gestão interna e comunicação eficaz entre as equipes.
 
-### 9. Empresas (empresa_crm):
-Esta tabela hipotética armazena informações sobre escolas e instituições educacionais que estão cadastradas na base de dados. Cada escola representa uma potencial oportunidade de negócio ou parceria. A tabela inclui dados como o nome da escola, localização, contato e status de oportunidade.
+### Clientes do Gustavo (gustavo_clientes_estatico):
+Base de dados personalizada para consulta pelo Vinicius e equipe de IM, contendo um filtro específico de clientes para facilitar análises e estratégias direcionadas.
 
-### 10. EscolaPrivada (EscolaPrivada_estatica):
-Base para Escola Privada dentro do escopo Bernoulli
+### Localização (localizacao_crm):
+Consolida informações de localização de todas as escolas cadastradas no CRM, oferecendo uma visão completa e detalhada dos endereços, facilitando planejamentos logísticos e estratégicos.
 
-### 11. Funcionarios (funcionarios_crm):
-Funcionários cadastrados dentro do sistema CRM
+### Log de Python (log_python):
+Registra as atividades do ETL realizadas pelo time de IM, permitindo um acompanhamento detalhado do histórico de consultas e manipulações de dados, essencial para a auditoria e otimização dos processos de tratamento de dados.
 
-### 12. Clientes (gustavo_clientes_estatico):
-Base de Clientes com um filtro para consulta do Vinicius do time de IM
+### Oportunidades (oportunidades_crm):
+Apresenta um registro abrangente de todas as oportunidades de negócio abertas no CRM, incluindo detalhes como a data de abertura, estado da negociação, e outros dados vitais para entender o status atual e potencial de cada oportunidade.
 
-### 13. Localizacao (localizacao_crm):
-Tabela consolidada de todas os dados de localização do CRM cada endereço consolidado para exibir todos os dados necessários sobre endereços de cada escola cadastrada 
+### Parceiros BSE (parceiro_bse_operacoes):
+Fornece informações detalhadas sobre os parceiros para a equipe de operações, essencial para avaliações de potencial de compras e gestão de estoque, visando uma operacionalização eficiente e estratégica.
 
-### 14. log_python :
-Controle de atividade do ETL do time de IM para verificar o histórico de consulta.
+### Passaporte (passaporte_estatico):
+Reúne dados de várias consultas no CRM para identificar escolas elegíveis para certos critérios ou programas específicos, contendo informações como endereço e status atual com a Bernoulli, facilitando o acesso a dados segmentados para ações específicas.
 
-### 15. oportunidades (oportunidades_crm):
-Todas as oportunidades aberta no CRM com dados de abertura temperatura da negociação entre outros dados importante para entender a situação de oportunidade com uma escola.
+### Preço dos Concorrentes (PrecoConcorrentesFinal_estatico):
+Avalia a competitividade do mercado educacional, registrando dados sobre a relação dos concorrentes com as escolas, incluindo aspectos como contratos e nível de satisfação, o que é crucial para estratégias de precificação e posicionamento.
 
-### 16. parceiroBSE (parceiro_bse_operacoes):
-Essa base serve como um guia para a equipe de operações, fornecendo dados detalhados sobre os parceiros para avaliar o potencial de compras futuras, o que é crucial para a gestão eficaz do estoque.
+### Preços Bernoulli (PrecosBernoulli_estatico):
+Lista os preços dos materiais e serviços oferecidos pela Bernoulli, essencial para a equipe comercial na elaboração de propostas e negociações, garantindo a consistência e competitividade da oferta.
 
-### 17. passaporte(passaporte_estatico):
-Base gerada através de varias consultas dentro do CRM para entender escolas que entram para essa validação com dados de escola endereço e em relação a escola esta hoje com o Bernoulli
+### Solicitações Comerciais (solicitacoes_crm):
+Agrupa solicitações feitas ao time de IM, incluindo pedidos de análises de mercado e outros dados relevantes para o suporte às decisões estratégicas e operacionais da equipe comercial.
 
-### 18. Preço concorrentes (PrecoConcorrentesFinal_estatico):
-Dados de como esta a relação dos concorrentes com a escola desde a contrato ou nível de satisfação 
+### Unidades Bernoulli (UnidadesBernoulli_estatico):
+Contém informações detalhadas sobre a localização e características das unidades Bernoulli, apoiando estratégias de marketing, expansão e pesquisa de mercado com base na distribuição geográfica das escolas.
 
-### 19. PrecosBernoulli (PrecosBernoulli_estatico):
-Precos do bernoulli de cada material disponibilizado por nos
-
-### 20. solicitações (solicitacoes_crm)
-Solicitações do comercial ou correlatos para o time de IM como paper de mercado entre outros dados de pedidos
-
-### 21. UnidadesBernoulli (UnidadesBernoulli_estatico):
-Dados sobre as unidades Bernoulli disponibilizados para entender a localização de nossas escolas para pesquisa futuras
-
-### 22. visitas (visitas_crm):
-Registros de visitas a escolas parceiras ou em potencial contem dados de data de visita quem realizou que atendeu o funcionário e observações importante sobre a visita
+### Visitas (visitas_crm):
+Documenta visitas realizadas a escolas parceiras ou potenciais, incluindo dados como a data da visita, participantes, contato na escola e observações críticas, fornecendo uma base de conhecimento valiosa para o fortalecimento das relações e entendimento das necessidades dos parceiros.
 
 @BernoulliIM
